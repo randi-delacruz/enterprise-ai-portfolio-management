@@ -1,0 +1,4 @@
+# Phase 2 — draft, paused
+Role defaults are starting points, not entitlements. Security approval is mandatory. Workflow exceptions require an owner, expected outcome, approved data class and review. Proposed 60-day inactivity review with employee and manager consultation; protect accessibility and seasonal needs.
+Vendor hypotheses: Copilot for Microsoft 365 workflows; ChatGPT Enterprise for cross-functional analysis; Claude Enterprise for complex documents. Not verified rankings. Proposed weights: workflow fit 35%, quality 25%, cost 20%, usability 10%, administration 10%; security, identity, data and contractual eligibility are hard gates.
+Balanced scenario is a candidate for investigation, not an approved cancellation plan. Validate individual entitlements, renewal terms, workflow tests and transition costs. Preserve active headcount and report financial savings separately from capacity and quality.
