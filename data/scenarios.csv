@@ -1,0 +1,5 @@
+scenario,copilot_seats,chatgpt_seats,claude_seats,annual_overhead
+baseline,4000,1500,450,114000
+conservative,3800,1400,400,114000
+balanced,3500,1150,350,114000
+aggressive,3300,1000,300,114000
