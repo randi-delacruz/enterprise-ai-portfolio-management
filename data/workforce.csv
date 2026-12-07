@@ -1,0 +1,7 @@
+segment,employees,unique_licensed,active_unique,copilot_seats,chatgpt_seats,claude_seats
+IT,2000,1100,880,800,500,200
+Finance,1000,500,350,450,100,50
+HR,1000,400,240,350,100,0
+Marketing,1500,800,600,500,400,100
+Operations,4500,1200,660,1000,300,100
+Retail,15000,1000,400,900,100,0
