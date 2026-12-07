@@ -1,0 +1,2 @@
+# Synthetic baseline
+Illustrative monthly prices, not vendor quotes: Copilot $30; ChatGPT $35; Claude $40. Annual seat cost $2,286,000; overhead $114,000; total $2,400,000. Seats 4,000 / 1,500 / 450. Unique licensed 5,000; active 3,130. Aggregate counts do not establish individual overlap or eligibility. Assume 48 working weeks. No real adoption or savings claims. Annual run-rate reductions are not first-year cash savings.
