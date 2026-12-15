@@ -1,0 +1,11 @@
+{
+  "scenario": "independent_scoped_mvp",
+  "employees": 5000,
+  "annual_ceiling": 1200000,
+  "license_envelope": 720000,
+  "enablement": 180000,
+  "governance": 120000,
+  "evaluation": 60000,
+  "reserve": 120000,
+  "review_days": 90
+}
