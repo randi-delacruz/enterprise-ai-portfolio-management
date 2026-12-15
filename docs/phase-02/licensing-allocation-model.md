@@ -1,0 +1,4 @@
+# Licensing allocation
+Annual seat spend = sum(seats * monthly price * 12). Available licensing funding = ceiling - fixed nonlicense costs - reserve. Baseline $1.2M - $360k - $120k = $720k; 2,000 seats at $30 = $720k. At 75% active usage, 1,500 active unique, 500 inactive, $180k annual inactive-seat exposure (not savings). Workforce coverage 40%; active workforce coverage 30%. No overlap assumed in scoped scenario. Contractual commitments, proration and renewal timing must be modeled before claiming cash savings.
+
+Scenarios (same ceiling and reserve): $25/seat permits 2,400 seats; $30 permits 2,000; $40 permits 1,500. Holding 2,000 seats at $40 breaches licensing envelope by $240k. Adoption scenarios 60/75/90% imply 1,200/1,500/1,800 active users. Do not reduce denominators to manufacture adoption improvements. Reallocation is not necessarily cash recovery.
